@@ -7,16 +7,13 @@
     <link rel="stylesheet" href="{{ $style.Permalink }}" />
     <title>Diefesson's Digital Garden</title>
   </head>
-
   <body>
     <div class="site">
       {{ partial "navigation.html" . }}
-      <main class="main">
-        {{ block "main". }}
-          MISSING MAIN BLOCK
-        {{ end }}
-      </main>
-      {{ partial "footer.html" }}
+      {{ block "main" . }}
+        MISSING MAIN BLOCK
+      {{ end }}
+      {{ partial "footer.html" . }}
     </div>
   </body>
 </html>
