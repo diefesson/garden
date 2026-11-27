@@ -12,12 +12,12 @@ Given the chance I will strongly prefer [FOSS](https://itsfoss.com/what-is-foss/
 
 # Buttons
 
-![Powered by Linux](/88x31/welcometobrazil.png)
-![Made with my own Paws](/88x31/madewithmyownpaws.png)
-[![Powered by Linux](/88x31/poweredbylinux.png)](https://fedoraproject.org/)
-[![Tested in Firefox](/88x31/firefox.gif)](https://www.firefox.com)
-[![uBlock Origin](/88x31/ublockorigin.png)](https://ublockorigin.com/)
-![Aromantic](/88x31/aromantic.png)
-![Assexual](/88x31/asexual.png)
+![Powered by Linux](88x31/welcometobrazil.png)
+![Made with my own Paws](88x31/madewithmyownpaws.png)
+[![Powered by Linux](88x31/poweredbylinux.png)](https://fedoraproject.org/)
+[![Tested in Firefox](88x31/firefox.gif)](https://www.firefox.com)
+[![uBlock Origin](88x31/ublockorigin.png)](https://ublockorigin.com/)
+![Aromantic](88x31/aromantic.png)
+![Assexual](88x31/asexual.png)
 
 Check this for more buttons: https://matdoes.dev/buttons
