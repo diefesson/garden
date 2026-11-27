@@ -2,13 +2,17 @@
 {{ $nice_reads := site.GetPage "/nice-reads" }}
 {{ $about_me := site.GetPage "/about-me" }}
 <nav class="navigation" id="navigation">
-  <span class="navigation-title">
-    <a href="{{ $home.Permalink }}">{{ $home.LinkTitle }}</a>
-  </span>
-  <span>
-    <a href="{{ $nice_reads.Permalink }}">{{ $nice_reads.LinkTitle }}</a>
-  </span>
-  <span>
-    <a href="{{ $about_me.Permalink }}">{{ $about_me.LinkTitle }}</a>
-  </span>
+  <div class="navigation-left">
+    <span class="navigation-title">
+      <a href="{{ $home.Permalink }}">{{ $home.LinkTitle }}</a>
+    </span>
+  </div>
+  <div class="navigation-right">
+    <span>
+      <a href="{{ $nice_reads.Permalink }}">{{ $nice_reads.LinkTitle }}</a>
+    </span>
+    <span>
+      <a href="{{ $about_me.Permalink }}">{{ $about_me.LinkTitle }}</a>
+    </span>
+  </div>
 </nav>

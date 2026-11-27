@@ -1,11 +1,11 @@
 <header class="header">
   <h1>{{ .Title }}</h1>
   <div>
-    {{ if .Date }}
-      <span>At {{ .Date | time.Format "2006-01-02" }}</span>
+    {{ if and (.Date) (not .Params.hide_date) }}
+      <span>Posted at {{ .Date | time.Format "2006-01-02" }}</span>
     {{ end }}
     {{ if .Params.Authors }}
-      <span>By {{ delimit .Params.Authors ", " }}</span>
+      <span>By {{ delimit .Params.Authors ", " " and " }}</span>
     {{ end }}
   </div>
 </header>

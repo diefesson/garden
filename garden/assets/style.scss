@@ -1,27 +1,33 @@
-$font-sans: sans-serif;
-$font-monospace: monospace;
-
-$background-color: #0e0e0e;
-
+/* Site */
+$site-background-color: #0e0e0e;
+$site-color: #eeeeee;
+$site-color-faded: #aaaaaa;
+$site-font: 62.5% sans-serif;
+/* Get rid of this trick */
+$site-link-color: #0078f9;
+$site-link-color-hover: #00edc5;
+$site-link-transition: 0.1s;
 $site-width: 800px;
 
-$navigation-text-color: #eeeeee;
+/* Navigation */
 $navigation-animation-duration: 3s;
 $navigation-border-thickness: 6px;
+$navigation-color: #eeeeee;
+$navigation-font: 2.4rem sans-serif;
 
-$text-color: #eeeeee;
-$text-color-faded: #aaaaaa;
+/* Header */
+$header-border-size: 2px;
+$header-font: 1.4rem sans-serif;
+$header-font-title: 4rem sans-serif;
 
-$link-color: #0078f9;
-$link-color-visited: #3e00f9;
-$link-color-hover: #00edc5;
-$link-transition: 0.1s;
+/* Footer */
+$footer-border-size: 2px;
+$footer-font: 1.8rem sans-serif;
 
 html {
-    font-size: 62.5%;
-    font-family: $font-sans;
-    color: $text-color;
-    background-color: $background-color;
+    font: $site-font;
+    color: $site-color;
+    background-color: $site-background-color;
     scroll-behavior: smooth;
 }
 
@@ -36,31 +42,41 @@ body {
 }
 
 .navigation {
+    font: $navigation-font;
     grid-column: 2 / span 1;
     display: flex;
     flex-direction: row;
     gap: 0.8em;
+    justify-content: space-between;
     align-items: baseline;
     box-sizing: border-box;
-    border-top: $navigation-border-thickness solid $text-color;
-    border-bottom: $navigation-border-thickness solid $text-color;
+    border-top: $navigation-border-thickness solid $site-color;
+    border-bottom: $navigation-border-thickness solid $site-color;
     padding: 0.4em;
-    margin-top: 1em;
+    margin-top: 0.4em;
     margin-bottom: 2.4em;
 }
 
-.navigation span {
-    font-family: $font-monospace;
-    font-size: 2.4rem;
-}
-
 .navigation .navigation-title {
-    font-size: 2.4rem;
+    font-size: 1.2em;
     font-weight: bold;
 }
 
+.navigation .navigation-left {
+    justify-content: start;
+}
+
+.navigation .navigation-right {
+    justify-content: end;
+}
+
 .navigation span {
-    color: $navigation-text-color;
+    color: $navigation-color;
+    transition: $site-link-transition;
+}
+
+.navigation span:hover {
+    color: $site-link-color-hover;
 }
 
 .navigation a {
@@ -74,49 +90,40 @@ body {
 }
 
 .header {
+    font: $header-font;
     display: flex;
     flex-direction: column;
-    align-items: start;
-    margin-bottom: 1.4em;
-}
-
-header span {
-    font-size: 1.4rem;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1em;
+    padding-bottom: 1em;
+    border-bottom: $header-border-size solid;
 }
 
 .header h1 {
-    font-size: 4rem;
-    margin: 0px 0 0.2em 0;
+    font-size: 2.8em;
+    margin: 0 0 0.4em 0;
+}
+
+.header div {
+    display: flex;
+    flex-direction: column;
 }
 
 .header div span {
-    color: $text-color-faded;
+    color: $site-color-faded;
     white-space: nowrap;
+    margin-bottom: 0.2em;
 }
 
 .main a {
-    color: $link-color;
+    color: $site-link-color;
     text-decoration: none;
-    transition: $link-transition;
-}
-
-.main a:visited {
-    color: $link-color-visited;
+    transition: $site-link-transition;
 }
 
 .main a:hover {
-    color: $link-color-hover;
-}
-
-.main code {
-    color: $text-color-faded;
-    font-family: $font-monospace;
-}
-
-.main .giallo {
-    overflow-x: auto;
-    padding: 0.8em;
-    border-radius: 0.8em;
+    color: $site-link-color-hover;
 }
 
 .main table {
@@ -127,7 +134,6 @@ header span {
     font-size: 1.6rem;
     white-space: nowrap;
 }
-
 
 .main thead {
     border-top: 1px solid #ffffff;
@@ -146,8 +152,9 @@ header span {
 }
 
 .footer {
+    font: $footer-font;
     grid-column: 2 / span 1;
-    border-top: 2px solid $text-color;
+    border-top: 2px solid $site-color;
     box-sizing: border-box;
     margin-top: 2.4em;
     display: flex;
@@ -158,10 +165,10 @@ header span {
 }
 
 .footer a {
-    color: $link-color;
+    color: $site-link-color;
     text-decoration: none;
 }
 
 .footer a:hover {
-    color: $link-color-hover
+    color: $site-link-color-hover
 }
