@@ -1,14 +1,21 @@
 $font-sans: sans-serif;
 $font-monospace: monospace;
 
-$active-color: #ffae00;
-$active-color-hover: #ffe100;
-$text-color: #ffffff;
-$text-color-faded: #cccccc;
-$background-color: #231919;
+$background-color: #0e0e0e;
 
-$content-text-color: $text-color;
-$content-link-color: $active-color-hover;
+$site-width: 800px;
+
+$navigation-text-color: #eeeeee;
+$navigation-animation-duration: 3s;
+$navigation-border-thickness: 6px;
+
+$text-color: #eeeeee;
+$text-color-faded: #aaaaaa;
+
+$link-color: #0078f9;
+$link-color-visited: #3e00f9;
+$link-color-hover: #00edc5;
+$link-transition: 0.1s;
 
 html {
     font-size: 62.5%;
@@ -25,7 +32,7 @@ body {
 
 .site {
     display: grid;
-    grid-template-columns: auto min(700px, 100vw) auto;
+    grid-template-columns: auto min($site-width, 100vw) auto;
 }
 
 .navigation {
@@ -35,33 +42,30 @@ body {
     gap: 0.8em;
     align-items: baseline;
     box-sizing: border-box;
-    border-top: 2px solid $text-color;
-    border-bottom: 2px solid $text-color;
+    border-top: $navigation-border-thickness solid $text-color;
+    border-bottom: $navigation-border-thickness solid $text-color;
     padding: 0.4em;
     margin-top: 1em;
     margin-bottom: 2.4em;
 }
 
 .navigation span {
+    font-family: $font-monospace;
     font-size: 2.4rem;
 }
 
 .navigation .navigation-title {
-    font-size: 2.8rem;
-    font-weight: 700;
+    font-size: 2.4rem;
+    font-weight: bold;
 }
 
-.navigation a:link {
-    color: $active-color;
+.navigation span {
+    color: $navigation-text-color;
+}
+
+.navigation a {
+    color: inherit;
     text-decoration: none;
-}
-
-.navigation a:visited {
-    color: $text-color;
-}
-
-.navigation a:hover {
-    color: $active-color-hover;
 }
 
 .main {
@@ -69,41 +73,39 @@ body {
     padding: 0 0.4em 0 0.4em;
 }
 
-.main header {
+.header {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    padding: 0 1.2em 0 1.2em;
-    margin-bottom: 2.8em;
+    align-items: start;
+    margin-bottom: 1.4em;
 }
 
-.main header h1 {
-    text-align: center;
+header span {
+    font-size: 1.4rem;
+}
+
+.header h1 {
     font-size: 4rem;
-    margin: 0px 0 0.4em 0;
+    margin: 0px 0 0.2em 0;
 }
 
-.main header p {
-    margin: 0 0 0.4em 0;
-    text-align: center;
-    color: $text-color-faded
-}
-
-.main header div {
+.header div span {
     color: $text-color-faded;
-}
-
-.main header div span {
     white-space: nowrap;
 }
 
 .main a {
-    color: $active-color;
+    color: $link-color;
     text-decoration: none;
+    transition: $link-transition;
+}
+
+.main a:visited {
+    color: $link-color-visited;
 }
 
 .main a:hover {
-    color: $active-color-hover;
+    color: $link-color-hover;
 }
 
 .main code {
@@ -156,10 +158,10 @@ body {
 }
 
 .footer a {
-    color: $active-color;
+    color: $link-color;
     text-decoration: none;
 }
 
 .footer a:hover {
-    color: $active-color-hover
+    color: $link-color-hover
 }
