@@ -46,7 +46,6 @@ body {
     grid-column: 2 / span 1;
     display: flex;
     flex-direction: row;
-    gap: 0.8em;
     justify-content: space-between;
     align-items: baseline;
     box-sizing: border-box;
@@ -57,22 +56,26 @@ body {
     margin-bottom: 2.4em;
 }
 
-.navigation .navigation-title {
+.navigation span {
+    color: $navigation-color;
+    transition: $site-link-transition;
+    text-align: center;
+    display: block;
+}
+
+.navigation span .navigation-title {
     font-size: 1.2em;
     font-weight: bold;
 }
 
-.navigation .navigation-left {
+.navigation span .navigation-left {
     justify-content: start;
 }
 
 .navigation .navigation-right {
+    display: flex;
+    gap: 0.4em;
     justify-content: end;
-}
-
-.navigation span {
-    color: $navigation-color;
-    transition: $site-link-transition;
 }
 
 .navigation span:hover {
