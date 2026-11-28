@@ -8,8 +8,6 @@ Hello there. I am Diefesson. A computer scientist with interests in games, music
 
 I have way too many hours with modded games such as Minecraft and Doom and I will absolutely blast [furry](https://www.youtube.com/watch?v=yZfgMgIOS3E) [music](https://www.youtube.com/watch?v=84F_UdwTcAg) and [loud](https://www.youtube.com/watch?v=m3QMnxy2Grk) [rock](https://www.youtube.com/watch?v=dLbcipFIQAU) whenever I get the chance.
 
-I prefer [FOSS](https://itsfoss.com/what-is-foss/) solutions for the sake of keeping control of my devices and data.
-
 # Buttons
 
 ![Powered by Linux](88x31/welcometobrazil.png)
