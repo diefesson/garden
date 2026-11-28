@@ -23,6 +23,7 @@ Some interesting reads.
 ## FOSS
 
 - [Free Software Needs Free Tools](https://mako.cc/writing/hill-free_tools.html) (Benjamin Mako Hill, 2010)
+- [Beyond Linux: A Journey Through the Open Source Ecosystem](https://it-notes.dragas.net/2026/11/17/beyond-linux-a-journey-through-the-open-source-ecosystem/) (Stefano Marinelli, 2026)
 
 ## Security and privacy
 
